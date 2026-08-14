@@ -19,11 +19,7 @@ Most of my work revolves around embedded Linux, ARM devices, desktop application
 I spend a lot of time debugging drivers, configuring operating systems, flashing firmware, integrating
 peripherals and making software work reliably in environments where everything matters.
 ```
-<p align="left">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=SHANLIGE&show_icons=true&theme=tokyonight" />
-
-</p>
 
 ## Technologies 
 
