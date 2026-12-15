@@ -1,29 +1,19 @@
-
 <!-- ===================== BANNER ===================== -->
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="100%"/>
 </p>
 
 <!-- ===================== BUTTONS ===================== -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:TU_CORREO@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/TU_USUARIO?tab=repositories">
-    <img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="TU_LINK_AL_CV">
-    <img src="https://img.shields.io/badge/RESUME-0d1117?style=for-the-badge&logo=readdotcv&logoColor=white"/>
-  </a>
-</p>
-
-<!-- ===================== TYPING ===================== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=600&lines=Building+software+that+bridges+hardware+and+UX;Embedded+Linux+%E2%80%A2+ARM+%E2%80%A2+Kiosks;Debugging+drivers+so+you+don't+have+to+%F0%9F%90%A7" />
-</p>
+<table align="center" width="100%">
+<tr>
+<td align="center" width="1000">
+  <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="TU_LINK_AL_CV"><img src="https://img.shields.io/badge/RESUME-0d1117?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -46,7 +36,7 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="160"/>
+<img src="https://github.com/user-attachments/assets/804aab2d-e65b-49dd-a78a-035f496e4844" alt="Nat" width="260"/>
 
 </td>
 </tr>
