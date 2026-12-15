@@ -1,6 +1,7 @@
+
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,40:302b63,75:7b2ff7,100:f107a3&text=Nat&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Linux%20Developer%20%E2%80%A2%20Embedded%20Linux&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="100%"/>
 </p>
 
 <!-- ===================== BUTTONS ===================== -->
