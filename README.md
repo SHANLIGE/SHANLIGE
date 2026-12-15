@@ -36,7 +36,7 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://github.com/user-attachments/assets/804aab2d-e65b-49dd-a78a-035f496e4844" alt="Nat" width="260"/>
+<img src="./butterfly.jpg" alt="butterfly" width="220"/>
 
 </td>
 </tr>
@@ -105,5 +105,4 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:f107a3,25:7b2ff7,60:302b63,100:0f0c29" width="100%"/>
 </p>
-
 
