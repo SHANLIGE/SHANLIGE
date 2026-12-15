@@ -1,15 +1,15 @@
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="100%" heig/>
+  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="1000" heigth="500"/>
 </p>
 
 <!-- ===================== BUTTONS ===================== --><table align="center" width="100%">
 <tr>
-<td align="center" width="334">
+<td align="center" width="335">
   <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
    </td>
- <td align="center" width="334"> <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a></td>
-<td align="center" width="334"> <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a></td>
+ <td align="center" width="335"> <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a></td>
+<td align="center" width="335"> <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a></td>
  
 </tr>
 </table>
@@ -45,7 +45,6 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- ===================== TECH ===================== -->
 ## 🛠 Technologies
 
 **Languages**
