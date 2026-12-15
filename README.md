@@ -1,23 +1,22 @@
-<!-- ===================== BANNER ===================== -->
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="100%"/>
+  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="100%" heig/>
 </p>
 
-<!-- ===================== BUTTONS ===================== -->
-<table align="center" width="100%">
+<!-- ===================== BUTTONS ===================== --><table align="center" width="100%">
 <tr>
-<td align="center" width="1000">
+<td align="center" width="300">
   <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="TU_LINK_AL_CV"><img src="https://img.shields.io/badge/RESUME-0d1117?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
-</td>
+   </td>
+ <td align="center" width="300"> <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a></td>
+<td align="center" width="300"> <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a></td>
+ 
 </tr>
 </table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- ===================== ABOUT ===================== -->
+
 <details open>
 <summary><h2>Hey there! I'm Nat 🐱</h2></summary>
 
@@ -100,14 +99,4 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 </td>
 </tr>
 </table>
-
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:f107a3,25:7b2ff7,60:302b63,100:0f0c29" width="100%"/>
-</p>
-
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:f107a3,25:7b2ff7,60:302b63,100:0f0c29" width="100%"/>
-</p>
 
