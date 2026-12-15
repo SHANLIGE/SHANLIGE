@@ -5,11 +5,11 @@
 
 <!-- ===================== BUTTONS ===================== --><table align="center" width="100%">
 <tr>
-<td align="center" width="325">
+<td align="center" width="334">
   <a href="https://www.linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
    </td>
- <td align="center" width="325"> <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a></td>
-<td align="center" width="325"> <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a></td>
+ <td align="center" width="334"> <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/></a></td>
+<td align="center" width="334"> <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a></td>
  
 </tr>
 </table>
