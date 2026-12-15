@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="1000" height="500"/>
+  <img src="https://github.com/user-attachments/assets/e7523557-d5da-4bd3-84e0-b2388482cf98" alt="banner" width="1000" height="300"/>
 </p>
 
 <!-- ===================== BUTTONS ===================== --><table align="center" width="100%">
