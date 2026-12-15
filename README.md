@@ -45,25 +45,13 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🛠 Technologies
+## Technologies
 
 **Languages**
 <p>
   <img src="https://skillicons.dev/icons?i=python,javascript,typescript,bash,cpp,html,css&theme=dark" />
-</p>
-
-**Frameworks & Libraries**
-<p>
   <img src="https://skillicons.dev/icons?i=react,nodejs,qt,opencv&theme=dark" />
-</p>
-
-**Linux**
-<p>
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,arch&theme=dark" />
-</p>
-
-**Databases**
-<p>
   <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres&theme=dark" />
 </p>
 
@@ -82,7 +70,7 @@ Currently I'm focusing my energy on **Linux-based kiosk and digital signage syst
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <!-- ===================== FUN FACTS ===================== -->
-## 😺 Fun Facts
+## Fun Facts
 
 <table>
 <tr>
